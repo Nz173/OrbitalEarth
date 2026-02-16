@@ -1,0 +1,5 @@
+name: OrbitalEarth
+version: '1.0'
+main: org.nz.OrbitalEarth
+api-version: '1.21'
+authors: [ Nz_173 ]
